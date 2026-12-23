@@ -1,0 +1,25 @@
+    *{
+    padding: 0;
+    margin: 0;
+}
+body{
+     font-family: "Poppins", sans-serif;
+     background-color: darkolivegreen;
+}
+.car{
+    color: darkgrey;
+    text-align: center;
+    padding: 15px;
+}
+.containor{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-around;
+
+}
+.containor div{
+    width: 200px;
+    color: antiquewhite;
+    margin: 10px;
+    flex-basis: 20%;
+}
